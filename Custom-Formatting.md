@@ -1,4 +1,4 @@
-GitLens supports rich customization options over how commits and files are displayed within GitLens' views. Many of these flexible customizations are expressed as template strings, which can contain replacement placeholders (tokens). Replacement tokens are indicated by the dollar sign and curly braces: `${token}`. The set of available replacement tokens is dependent upon what is being formatted, a commit or a file. Any spaces in the template strings will be preserved.
+GitLens supports rich customization options over how commits and files are displayed within GitLens' views. Many of these flexible customizations are expressed as template strings, which can contain replacement placeholders (tokens). Replacement tokens are indicated by the dollar sign and curly braces: `${token}`. The set of available replacement tokens is dependent upon what is being formatted, a [commit](#commit-tokens) or a [file](#file-tokens). Any spaces in the template strings will be preserved.
 
 **Examples:** (spaces are shown as `·`)
  - `"${author}"`
