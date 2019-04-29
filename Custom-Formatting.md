@@ -1,5 +1,3 @@
-# Custom Formatting
-
 GitLens supports rich customization options over how commits and files are displayed within GitLens' views. Many of these flexible customizations are expressed as template strings, which can contain replacement placeholders (tokens). Replacement tokens are indicated by the dollar sign and curly braces: `${expression}`. The set of available replacement tokens is dependent upon what is being formatted, a commit or a file.
 
 Examples:
