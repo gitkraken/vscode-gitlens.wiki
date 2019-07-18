@@ -62,7 +62,7 @@ Template strings for formatting commits support the following replacement tokens
  - `${avatar}` &mdash; commit author avatar
  - `${changes}` &mdash; a commit indicator of adds, changes, renames, and deletes (e.g. +1 ~3 -0)
  - `${changesShort}` &mdash; a shortened commit indicator of adds, changes, renames, and deletes (e.g. +1~3)
- - `${tips}` &mdash; indicator of commits that are tips of branches and/or tags
+ - `${tips}` &mdash; an indicator if the commit is a tip of any branches or tags
  - `${commands}` &mdash; a set of commit command buttons &mdash; only valid in hovers
 
 ## File Tokens
