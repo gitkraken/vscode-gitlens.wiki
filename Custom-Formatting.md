@@ -59,11 +59,11 @@ Template strings for formatting commits support the following replacement tokens
  - `${committerDate}` &mdash; formatted committed date
    - Date formatting is controlled by the [`gitlens.defaultDateFormat` setting](https://github.com/eamodio/vscode-gitlens#general-settings-)
  - `${committerAgoOrDate}` &mdash; relative or formatted committed date controlled by the [`gitlens.defaultDateStyle` setting](https://github.com/eamodio/vscode-gitlens#general-settings-)
- - `${avatar}` &mdash; commit author avatar
- - `${changes}` &mdash; a commit indicator of adds, changes, renames, and deletes (e.g. +1 ~3 -0)
- - `${changesShort}` &mdash; a shortened commit indicator of adds, changes, renames, and deletes (e.g. +1~3)
  - `${tips}` &mdash; an indicator if the commit is a tip of any branches or tags
- - `${commands}` &mdash; a set of commit command buttons &mdash; only valid in hovers
+ - `${changes}` &mdash; a commit indicator of adds, changes, renames, and deletes (e.g. +1 ~3 -0) &mdash; not always available
+ - `${changesShort}` &mdash; a shortened commit indicator of adds, changes, renames, and deletes (e.g. +1~3) &mdash; not always available
+ - `${avatar}` &mdash; commit author avatar &mdash; only available in hovers
+ - `${commands}` &mdash; a set of commit command buttons &mdash; only available in hovers
 
 ## File Tokens
 
