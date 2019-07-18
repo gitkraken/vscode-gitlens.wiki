@@ -43,26 +43,27 @@ Template strings for formatting commits support the following replacement tokens
  - `${author}` &mdash; commit author
  - `${email}` &mdash; commit author e-mail
  - `${message}` &mdash; commit message
- - `${ago}` &mdash; relative commit date (e.g. 1 day ago)
+ - `${ago}` &mdash; relative commit or authored date (e.g. 1 day ago)
    - Date source (authored vs committed) is controlled by the [`gitlens.defaultDateSource` setting](https://github.com/eamodio/vscode-gitlens#general-settings-)
- - `${date}` &mdash; formatted commit date
+ - `${date}` &mdash; formatted commit or authored date
    - Date source (authored vs committed) is controlled by the [`gitlens.defaultDateSource` setting](https://github.com/eamodio/vscode-gitlens#general-settings-)
    - Date formatting is controlled by the [`gitlens.defaultDateFormat` setting](https://github.com/eamodio/vscode-gitlens#general-settings-)
- - `${agoOrDate}` &mdash; relative or formatted commit date controlled by the [`gitlens.defaultDateStyle` setting](https://github.com/eamodio/vscode-gitlens#general-settings-)
+ - `${agoOrDate}` &mdash; relative or formatted commit or authored date controlled by the [`gitlens.defaultDateStyle` setting](https://github.com/eamodio/vscode-gitlens#general-settings-)
    - Date source (authored vs committed) is controlled by the [`gitlens.defaultDateSource` setting](https://github.com/eamodio/vscode-gitlens#general-settings-)
  - `${authorAgo}` &mdash; relative authored date (e.g. 1 day ago)
  - `${authorDate}` &mdash; formatted authored date
    - Date formatting is controlled by the [`gitlens.defaultDateFormat` setting](https://github.com/eamodio/vscode-gitlens#general-settings-)
  - `${authorAgoOrDate}` &mdash; relative or formatted authored date controlled by the [`gitlens.defaultDateStyle` setting](https://github.com/eamodio/vscode-gitlens#general-settings-)
    - Date formatting is controlled by the [`gitlens.defaultDateFormat` setting](https://github.com/eamodio/vscode-gitlens#general-settings-)
- - `${avatar}` &mdash; commit author avatar
- - `${changes}` &mdash; a commit indicator of adds, changes, renames, and deletes (e.g. +1 ~3 -0)
- - `${changesShort}` &mdash; a shortened commit indicator of adds, changes, renames, and deletes (e.g. +1~3)
- - `${commands}` &mdash; a set of commit command "buttons"
  - `${committerAgo}` &mdash; relative committed date (e.g. 1 day ago)
  - `${committerDate}` &mdash; formatted committed date
    - Date formatting is controlled by the [`gitlens.defaultDateFormat` setting](https://github.com/eamodio/vscode-gitlens#general-settings-)
  - `${committerAgoOrDate}` &mdash; relative or formatted committed date controlled by the [`gitlens.defaultDateStyle` setting](https://github.com/eamodio/vscode-gitlens#general-settings-)
+ - `${avatar}` &mdash; commit author avatar
+ - `${changes}` &mdash; a commit indicator of adds, changes, renames, and deletes (e.g. +1 ~3 -0)
+ - `${changesShort}` &mdash; a shortened commit indicator of adds, changes, renames, and deletes (e.g. +1~3)
+ - `${tips}` &mdash; indicator of commits that are tips of branches and/or tags
+ - `${commands}` &mdash; a set of commit command buttons &mdash; only valid in hovers
 
 ## File Tokens
 
